@@ -1,0 +1,17 @@
+labels,pairs
+Disturbed / Loose spiral,19
+Loose spiral / Merging,8
+Disturbed / In-between smooth,6
+Round smooth / Tight spiral,5
+Disturbed / Round smooth,4
+"Edge-on, bulge / Loose spiral",4
+"Barred spiral / Edge-on, bulge",2
+"Edge-on, bulge / Tight spiral",2
+Barred spiral / Merging,2
+"Edge-on, no bulge / Tight spiral",1
+Barred spiral / Disturbed,1
+Merging / Round smooth,1
+"Edge-on, no bulge / Loose spiral",1
+Cigar smooth / Merging,1
+Merging / Tight spiral,1
+"Edge-on, no bulge / Merging",1
